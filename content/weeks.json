@@ -1,0 +1,483 @@
+[
+  {
+    "week": 4,
+    "sizeComparison": "poppy seed",
+    "weightGrams": "< 1g",
+    "lengthCm": "0.1 cm",
+    "developmentBullets": [
+      "The embryo has implanted in the uterine wall",
+      "The neural tube — your baby's future brain and spinal cord — is forming",
+      "The placenta is beginning to develop"
+    ],
+    "weeklySummary": "Your baby is a tiny cluster of cells no bigger than a poppy seed, but incredible things are already underway. The embryo has nestled into the uterine wall, and the very earliest foundations of the nervous system are being built. The placenta — your baby's lifeline for the next nine months — is starting to form.",
+    "maternalChanges": "You might not feel any different yet, and that's completely normal. Some people notice very light spotting or mild cramping as the embryo implants. A missed period may be your first clue."
+  },
+  {
+    "week": 5,
+    "sizeComparison": "orange seed",
+    "weightGrams": "< 1g",
+    "lengthCm": "0.2 cm",
+    "developmentBullets": [
+      "The heart is forming and has already started to beat",
+      "The circulatory system is the first system to become operational",
+      "The neural tube will close by next week"
+    ],
+    "weeklySummary": "Your little embryo resembles a tiny tadpole and is growing fast. The heart — made up of two tiny channels called heart tubes — has started beating. You might even see this flicker on an early ultrasound. The circulatory system is the very first body system to start working.",
+    "maternalChanges": "Morning sickness may begin to appear. Fatigue and breast tenderness are common as hormone levels rise rapidly. You might feel the need to nap more than usual."
+  },
+  {
+    "week": 6,
+    "sizeComparison": "sweet pea",
+    "weightGrams": "< 1g",
+    "lengthCm": "0.5 cm",
+    "developmentBullets": [
+      "Jaws, cheeks, and chin are beginning to form",
+      "Tiny dark spots mark where the eyes will be",
+      "The kidneys, liver, and lungs are taking shape"
+    ],
+    "weeklySummary": "Your baby's face is taking its very earliest shape this week. Little indentations on the sides of the head will become ear canals, dark spots will form the eyes, and a small bump will eventually become a button nose. The heart is beating 80 times per minute and getting faster every day.",
+    "maternalChanges": "Morning sickness may be picking up. Food aversions, fatigue, and mood swings are all common. Your body is working incredibly hard even though nothing shows yet."
+  },
+  {
+    "week": 7,
+    "sizeComparison": "blueberry",
+    "weightGrams": "< 1g",
+    "lengthCm": "1.0 cm",
+    "developmentBullets": [
+      "Baby is 10,000 times bigger than at conception",
+      "New brain cells are forming at 100 per minute",
+      "Arm and leg buds are dividing into hand, arm, shoulder, leg, knee, and foot segments"
+    ],
+    "weeklySummary": "Your baby is about the size of a blueberry, and most of this week's growth is concentrated in the head as the brain develops at an extraordinary pace. The mouth and tongue are forming, and those tiny arm and leg buds are starting to look more like actual limbs. The kidneys are in place and getting ready for their job.",
+    "maternalChanges": "Nausea, fatigue, and frequent urination are all common. Your uterus has already doubled in size, though you won't notice any outward changes yet."
+  },
+  {
+    "week": 8,
+    "sizeComparison": "raspberry",
+    "weightGrams": "1g",
+    "lengthCm": "1.6 cm",
+    "developmentBullets": [
+      "The heart is beating at 150 beats per minute — twice your rate",
+      "Lips, nose, eyelids, and back are taking shape",
+      "Baby is making tiny spontaneous movements"
+    ],
+    "weeklySummary": "Your baby is about the size of a raspberry and looking more human every day. The lips, nose, and eyelids are forming, and those very first movements are happening — tiny twitches too small for you to feel, but wonderfully real. The tail-like structure is nearly gone now.",
+    "maternalChanges": "Morning sickness may be at its peak. Your blood volume is increasing, which can make you feel warmer than usual. Clothes may feel a little tighter around the waist. You might need a bigger bra."
+  },
+  {
+    "week": 9,
+    "sizeComparison": "green olive",
+    "weightGrams": "2g",
+    "lengthCm": "2.5 cm",
+    "developmentBullets": [
+      "Baby officially graduates from embryo to fetus",
+      "Tiny muscles are forming, enabling the first arm and leg movements",
+      "The heartbeat may be audible via Doppler at your provider's office"
+    ],
+    "weeklySummary": "A big milestone — your baby has officially graduated from embryo to fetus. At about an inch long, tiny muscles are starting to form, which will allow those little arms and legs to move. You might even be able to hear the heartbeat at your next appointment — a sound that's sure to make your own heart skip a beat.",
+    "maternalChanges": "Mood swings are common as hormones surge. Your waist may start to feel thicker even though you're probably not showing yet. Emotional sensitivity is heightened."
+  },
+  {
+    "week": 10,
+    "sizeComparison": "prune",
+    "weightGrams": "4g",
+    "lengthCm": "3.1 cm",
+    "developmentBullets": [
+      "Bones and cartilage are forming — elbows already work",
+      "Tiny tooth buds are developing under the gums",
+      "The stomach is producing digestive juices"
+    ],
+    "weeklySummary": "At nearly 1.5 inches long and about the size of a prune, your baby is growing by leaps and bounds. The elbows are already working, tiny tooth buds are forming under the gums, and the kidneys are producing urine. The stomach is practicing digestion. Everything is being built with remarkable precision.",
+    "maternalChanges": "Visible veins may appear on your abdomen and breasts as blood volume continues to increase. Some people start to feel less nauseous around now."
+  },
+  {
+    "week": 11,
+    "sizeComparison": "fig",
+    "weightGrams": "7g",
+    "lengthCm": "4.1 cm",
+    "developmentBullets": [
+      "Hair follicles and fingernail beds are forming",
+      "Fingers and toes have separated from their webbed form",
+      "Your baby has open nasal passages, a tongue, and visible nipples"
+    ],
+    "weeklySummary": "Your baby is just over 2 inches long and has distinct human features now — with hands and feet separated into individual fingers and toes, ears nearly in their final shape, and a tongue and palate visible in the mouth. If you could peek inside, you'd see a tiny person taking shape.",
+    "maternalChanges": "You may start to notice thicker hair and stronger nails — a nice perk of pregnancy hormones. Energy levels might begin to stabilize."
+  },
+  {
+    "week": 12,
+    "sizeComparison": "lime",
+    "weightGrams": "14g",
+    "lengthCm": "5.4 cm",
+    "developmentBullets": [
+      "The digestive system is practicing contraction movements",
+      "Bone marrow is producing white blood cells",
+      "The pituitary gland has started producing hormones"
+    ],
+    "weeklySummary": "Your baby has more than doubled in size in three weeks, weighing half an ounce at about 2.5 inches. The digestive system is rehearsing, the immune system is gearing up with white blood cells, and the pituitary gland is producing its first hormones. The end of the first trimester — a real milestone.",
+    "maternalChanges": "Morning sickness often starts to ease. You might notice a small bump forming. Energy levels begin to return. The risk of miscarriage drops significantly after this week."
+  },
+  {
+    "week": 13,
+    "sizeComparison": "peach",
+    "weightGrams": "23g",
+    "lengthCm": "7.4 cm",
+    "developmentBullets": [
+      "Vocal cords are forming — baby will use these to cry soon",
+      "Intestines are moving from the umbilical cord into the abdomen",
+      "Fingerprints are beginning to develop"
+    ],
+    "weeklySummary": "Welcome to the cusp of the second trimester. Your baby is about the size of a peach, and the head is still large — about half the body length — but the body is catching up. The intestines are settling into their permanent home in the abdomen, and your baby's unique fingerprints are forming.",
+    "maternalChanges": "Many people feel a burst of energy as the second trimester begins. Round ligament pain may start as your belly grows. The uterus can now be felt just above the pubic bone."
+  },
+  {
+    "week": 14,
+    "sizeComparison": "lemon",
+    "weightGrams": "43g",
+    "lengthCm": "8.7 cm",
+    "developmentBullets": [
+      "Baby might be sprouting hair on the head and eyebrows",
+      "A soft downy covering called lanugo keeps baby warm",
+      "The neck is getting longer and the head more upright"
+    ],
+    "weeklySummary": "Your baby is about the size of your clenched fist and is straightening up — the neck is growing longer and the head is becoming more erect. Fine downy hair called lanugo is covering the body like a tiny warm blanket. Eyebrow hair is filling in, and your baby may be growing hair on top of that adorable head.",
+    "maternalChanges": "Appetite may increase as nausea fades. You're entering what many call the 'golden trimester' — more energy, less sickness, and the joy of a growing bump."
+  },
+  {
+    "week": 15,
+    "sizeComparison": "navel orange",
+    "weightGrams": "70g",
+    "lengthCm": "10 cm",
+    "developmentBullets": [
+      "Baby can wiggle fingers and toes and even suck a thumb",
+      "Breathing, sucking, and swallowing movements are being practiced",
+      "The ears are now properly positioned on the sides of the head"
+    ],
+    "weeklySummary": "At 4.5 inches and about 2–3 ounces, your baby is looking more like the baby of your dreams every day. The ears have moved to their proper position, the eyes are shifting toward the front of the face, and your little one already has the coordination to suck a thumb. Practice makes perfect.",
+    "maternalChanges": "You may notice a 'pregnancy glow' as blood flow increases to the skin. The top of your uterus is starting to rise above the pelvis."
+  },
+  {
+    "week": 16,
+    "sizeComparison": "avocado",
+    "weightGrams": "100g",
+    "lengthCm": "11.6 cm",
+    "developmentBullets": [
+      "Eyes are working — baby can perceive light through closed lids",
+      "Back muscles are strengthening, allowing baby to straighten out",
+      "Baby will squirm if you poke your belly"
+    ],
+    "weeklySummary": "Your baby now has functioning eyes (complete with eyebrows and eyelashes!), and can perceive light even through closed eyelids. At 3–5 ounces, those back muscles are getting stronger and baby is becoming more sensitive to touch. You'll start feeling movement within the next few weeks.",
+    "maternalChanges": "You might start to feel the first flutters of movement called quickening. Your bump is becoming more noticeable and your regular clothes are probably getting snug."
+  },
+  {
+    "week": 17,
+    "sizeComparison": "pomegranate",
+    "weightGrams": "140g",
+    "lengthCm": "13 cm",
+    "developmentBullets": [
+      "Body fat is beginning to form under the skin",
+      "The heart rate is now regulated by the brain at 140–150 bpm",
+      "Baby is practicing sucking and swallowing for life outside"
+    ],
+    "weeklySummary": "Your baby is about palm-size now — 5 inches and 5+ ounces. Body fat is starting to accumulate (though baby is still quite skinny with nearly translucent skin). The heartbeat is now brain-regulated at 140–150 beats per minute, about twice your own. Every skill is being practiced for the big day.",
+    "maternalChanges": "Your uterus is about the size of a small melon and rising out of the pelvis. You may be able to feel its top about 2 inches below your belly button."
+  },
+  {
+    "week": 18,
+    "sizeComparison": "sweet potato",
+    "weightGrams": "190g",
+    "lengthCm": "14 cm",
+    "developmentBullets": [
+      "Unique fingerprints have formed on fingers and toes",
+      "Baby is learning to yawn and hiccup",
+      "You might start feeling twists, rolls, and kicks"
+    ],
+    "weeklySummary": "At 5.5 inches and about 5 ounces, your one-of-a-kind baby is truly one of a kind — complete with unique fingerprints. Your little one is perfecting new skills like yawning and hiccupping (you might even feel those hiccups soon!). Those first kicks and rolls may be just around the corner.",
+    "maternalChanges": "Dizziness can happen when you stand up quickly as your cardiovascular system adjusts. Back pain may increase as your center of gravity shifts."
+  },
+  {
+    "week": 19,
+    "sizeComparison": "mango",
+    "weightGrams": "240g",
+    "lengthCm": "15 cm",
+    "developmentBullets": [
+      "A creamy white protective coating called vernix caseosa now covers baby's skin",
+      "Without this coating, baby's skin would be wrinkled at birth",
+      "The senses are developing rapidly"
+    ],
+    "weeklySummary": "Your baby is about the size of a mango — 6 inches and half a pound. A greasy white substance called vernix caseosa now protects your baby's delicate skin from the surrounding amniotic fluid. It's like nature's moisturizer, and it will shed as delivery approaches.",
+    "maternalChanges": "You may feel more definite movements now. Leg cramps, especially at night, can become more common. Stay hydrated and stretch before bed."
+  },
+  {
+    "week": 20,
+    "sizeComparison": "banana",
+    "weightGrams": "300g",
+    "lengthCm": "25 cm",
+    "developmentBullets": [
+      "Halfway there — the anatomy scan typically happens now",
+      "Baby's gender can often be determined via ultrasound",
+      "If a girl, her uterus is fully formed with 7 million primitive eggs"
+    ],
+    "weeklySummary": "The halfway point! Your baby is about 10 ounces and 6.5 inches crown-to-rump. The anatomy scan ultrasound often happens around now. Your baby has plenty of room for twisting, turning, kicking, punching, and even the occasional somersault. If you haven't felt movement yet, you almost certainly will soon.",
+    "maternalChanges": "You're likely feeling regular movements now. The top of your uterus is at your belly button. There's no hiding that beautiful bump anymore."
+  },
+  {
+    "week": 21,
+    "sizeComparison": "large banana",
+    "weightGrams": "360g",
+    "lengthCm": "27 cm",
+    "developmentBullets": [
+      "Baby is swallowing amniotic fluid and tasting what you eat",
+      "Arms and legs are now in proportion",
+      "Cartilage throughout the body is turning to bone"
+    ],
+    "weeklySummary": "At about 7 inches and 11 ounces, your baby is swallowing amniotic fluid every day for hydration and nutrition practice. The flavor changes based on what you eat — so your little one is already developing taste preferences! Movements are much more coordinated now as neurons connect the brain to muscles.",
+    "maternalChanges": "You may feel hungrier than ever. Your baby is tasting what you taste, so variety in your diet is a lovely gift to your growing little one."
+  },
+  {
+    "week": 22,
+    "sizeComparison": "papaya",
+    "weightGrams": "430g",
+    "lengthCm": "28 cm",
+    "developmentBullets": [
+      "All five senses are developing — touch, sight, hearing, taste",
+      "Baby may grab onto the umbilical cord",
+      "Baby can perceive light and dark even with fused eyelids"
+    ],
+    "weeklySummary": "Your baby weighs a whole pound and is nearly 8 inches long. All the senses are developing: your baby can feel touch, perceive light, hear your voice and heartbeat, and taste the amniotic fluid. If you shine a flashlight on your belly, you might feel your baby react and turn away from the light.",
+    "maternalChanges": "The top of your uterus is about an inch above your belly button. You might notice increased vaginal discharge and stretching sensations along the sides of your belly."
+  },
+  {
+    "week": 23,
+    "sizeComparison": "grapefruit",
+    "weightGrams": "500g",
+    "lengthCm": "29 cm",
+    "developmentBullets": [
+      "Baby is beginning to pack on the pounds — weight will double by month's end",
+      "Organs and bones are visible through the still-translucent skin",
+      "Skin has a reddish hue from developing blood vessels"
+    ],
+    "weeklySummary": "Your baby is about 8 inches long and just over a pound, but weight gain is accelerating now. The skin is still a bit saggy and translucent — you could see the organs and bones through it — but fat is starting to fill things out. By month 8, no more see-through baby!",
+    "maternalChanges": "Your uterus is about the size of a basketball now. You might feel occasional Braxton Hicks contractions — your body's way of practicing."
+  },
+  {
+    "week": 24,
+    "sizeComparison": "corn on the cob",
+    "weightGrams": "600g",
+    "lengthCm": "30 cm",
+    "developmentBullets": [
+      "A viability milestone — lungs are producing surfactant",
+      "Face is almost fully formed with eyelashes, eyebrows, and hair",
+      "Hair has no pigment yet — all babies are snowy white at this stage"
+    ],
+    "weeklySummary": "A major milestone. Your baby is about 1.5 pounds with an achingly adorable face — complete with eyelashes, eyebrows, and hair (though it's snow white, since pigment hasn't arrived yet). The lungs are producing surfactant, a substance that will help them expand after birth. Weight gain is about 6 ounces per week now.",
+    "maternalChanges": "You might notice your belly button popping out. Back pain and leg cramps are common as your center of gravity shifts. Those baby kicks are getting stronger."
+  },
+  {
+    "week": 25,
+    "sizeComparison": "cauliflower",
+    "weightGrams": "680g",
+    "lengthCm": "34 cm",
+    "developmentBullets": [
+      "Capillaries are forming under the skin and filling with blood",
+      "Air sacs lined with capillaries are developing in the lungs",
+      "Nostrils are opening for the first practice breaths"
+    ],
+    "weeklySummary": "At 9 inches and over 1.5 pounds, exciting developments are happening. Tiny capillaries are forming under the skin and filling with blood, giving your baby a healthier color. The nostrils, which have been plugged, are starting to open — enabling the first practice breaths. Your baby's vocal cords are working too!",
+    "maternalChanges": "Shortness of breath may start as the uterus pushes upward. You might feel hiccups from your baby as those vocal cords and breathing muscles practice."
+  },
+  {
+    "week": 26,
+    "sizeComparison": "lettuce head",
+    "weightGrams": "900g",
+    "lengthCm": "35 cm",
+    "developmentBullets": [
+      "Eyes are beginning to open for the first time",
+      "Baby can now see and responds to bright light",
+      "The iris doesn't have pigmentation yet — eye color is still unknown"
+    ],
+    "weeklySummary": "A full 2 pounds and over 9 inches — and those beautiful eyes are opening for the very first time. The eyelids had been fused so the retina could develop, but now your baby can see. With heightened sight and hearing, you may notice more activity when there's bright light or loud noise.",
+    "maternalChanges": "Swelling in feet and ankles is common, especially later in the day. Staying hydrated and elevating your feet helps."
+  },
+  {
+    "week": 27,
+    "sizeComparison": "cauliflower",
+    "weightGrams": "1000g",
+    "lengthCm": "36 cm",
+    "developmentBullets": [
+      "Baby has more taste buds now than at any other time in life",
+      "Can taste the difference in amniotic fluid based on what you eat",
+      "Baby may hiccup in response to spicy foods"
+    ],
+    "weeklySummary": "Your baby graduates to a new growth chart — now measured head to toe at a full 15 inches and over 2 pounds. Fun fact: your baby has more taste buds right now than they'll ever have again. They can taste the difference in the amniotic fluid when you eat different foods, and might even hiccup in response to spicy meals.",
+    "maternalChanges": "Your uterus is about 2.5 inches above your belly button. Definite fetal activity patterns are emerging — you're getting to know your baby's schedule."
+  },
+  {
+    "week": 28,
+    "sizeComparison": "eggplant",
+    "weightGrams": "1100g",
+    "lengthCm": "38 cm",
+    "developmentBullets": [
+      "Welcome to the third trimester — baby can now blink",
+      "REM sleep has begun — your baby may be dreaming",
+      "Lungs are nearly fully mature"
+    ],
+    "weeklySummary": "Welcome to the third trimester! Your baby weighs 2.5 pounds and is nearly 16 inches long. The newest skill: blinking those sweet little eyes. And your baby may be dreaming about you — REM sleep cycles have begun. The lungs are nearly mature, though there's still growing to do.",
+    "maternalChanges": "Stronger kicks and more defined sleep/wake patterns from baby. Shortness of breath may increase. Your provider will likely start monitoring more closely."
+  },
+  {
+    "week": 29,
+    "sizeComparison": "butternut squash",
+    "weightGrams": "1300g",
+    "lengthCm": "39 cm",
+    "developmentBullets": [
+      "Baby may double or even triple in weight before birth",
+      "Fat is accumulating rapidly under the skin",
+      "As space gets tight, expect jabs and pokes instead of big kicks"
+    ],
+    "weeklySummary": "Your baby can be as tall as 17 inches and weigh nearly 3 pounds, and is close to ultimate birth length. Over the next 11 weeks, baby may double or triple in weight. As the womb gets cozier, you'll feel more elbows and knees poking rather than big dramatic kicks.",
+    "maternalChanges": "Sleep may become more challenging. Finding a comfortable position takes creativity. A pillow between the knees while side-lying can help."
+  },
+  {
+    "week": 30,
+    "sizeComparison": "cabbage",
+    "weightGrams": "1500g",
+    "lengthCm": "40 cm",
+    "developmentBullets": [
+      "The brain is developing characteristic grooves and wrinkles",
+      "These brain folds allow for future expansion of brain tissue",
+      "Lanugo is starting to shed as baby fat takes over temperature regulation"
+    ],
+    "weeklySummary": "At 17 inches and over 3 pounds, your baby's brain is undergoing incredible development — taking on those characteristic grooves and wrinkles that allow for future learning and growth. The brain can now regulate body temperature, so that soft lanugo hair is starting to shed. Your baby is getting less fuzzy and more baby-like.",
+    "maternalChanges": "Heartburn may intensify. You might notice colostrum leaking from your breasts — your body is already preparing to nourish your baby."
+  },
+  {
+    "week": 31,
+    "sizeComparison": "coconut",
+    "weightGrams": "1600g",
+    "lengthCm": "41 cm",
+    "developmentBullets": [
+      "Baby's brain can process information from all five senses",
+      "Defined patterns of sleep (quiet) and awake (kicking) times",
+      "Trillions of brain connections are forming"
+    ],
+    "weeklySummary": "At 3+ pounds and 18 inches, your baby's brain is making trillions of connections. All five senses are working — your baby can track light, hear your voice, feel touch, and taste the amniotic fluid. You'll notice more defined patterns of when baby is awake and active versus peacefully sleeping.",
+    "maternalChanges": "Leg cramps and swelling may be more persistent. Frequent bathroom trips are back as the baby presses on your bladder."
+  },
+  {
+    "week": 32,
+    "sizeComparison": "squash",
+    "weightGrams": "1800g",
+    "lengthCm": "42 cm",
+    "developmentBullets": [
+      "Baby can suck a thumb — practicing for that first feeding",
+      "Skin is no longer transparent as fat fills in underneath",
+      "All survival skills are being rehearsed"
+    ],
+    "weeklySummary": "Almost 4 pounds and 19 inches — your baby is busy preparing for life on the outside. Swallowing, breathing, kicking, and sucking — it's all about practice. Your baby has been sucking their thumb for a while now (adorable!). The skin is finally opaque as fat deposits fill in beautifully underneath.",
+    "maternalChanges": "Braxton Hicks contractions may become more noticeable. Sleep is harder to find. Take rest where you can — you're in the home stretch."
+  },
+  {
+    "week": 33,
+    "sizeComparison": "pineapple",
+    "weightGrams": "2000g",
+    "lengthCm": "43 cm",
+    "developmentBullets": [
+      "Gaining about half a pound per week",
+      "Antibodies are passing from you to baby, building immunity",
+      "The amniotic fluid level has reached its maximum"
+    ],
+    "weeklySummary": "More than 4.5 pounds and gaining half a pound a week. The amniotic fluid has maxed out, which means those pokes and kicks might feel more intense with less cushioning. Antibodies are passing from you to your baby, building the immune system that will protect them in the outside world.",
+    "maternalChanges": "Kicks and pokes may feel sharper. You might waddle a bit more. Your body is transferring immunity to your baby — what a gift."
+  },
+  {
+    "week": 34,
+    "sizeComparison": "cantaloupe",
+    "weightGrams": "2300g",
+    "lengthCm": "45 cm",
+    "developmentBullets": [
+      "Fingernails have reached the tips of the fingers",
+      "If a boy, testicles are descending to their final position",
+      "Baby is about 20 inches — nearly birth length"
+    ],
+    "weeklySummary": "About 5 pounds and 20 inches — your baby is nearly at full birth length. Those tiny fingernails have reached the fingertips (time to add baby nail clippers to your shopping list!). The details are being perfected as your little one gets ready for their grand entrance.",
+    "maternalChanges": "Increased pressure on your pelvis. Waddling is now a way of life. Rest when you can — these last weeks are for conserving energy."
+  },
+  {
+    "week": 35,
+    "sizeComparison": "honeydew melon",
+    "weightGrams": "2500g",
+    "lengthCm": "46 cm",
+    "developmentBullets": [
+      "Brain development is happening at a mind-boggling pace",
+      "Most babies have settled into a head-down position",
+      "The skull is still soft and flexible for the journey through the birth canal"
+    ],
+    "weeklySummary": "5.5 pounds and still packing on brain cells at an incredible rate. Most babies have settled into a head-down, bottom-up position by now. The skull is designed to be soft and flexible — making that tight squeeze through the birth canal a little less tight for both of you.",
+    "maternalChanges": "You may feel the baby 'drop' lower into your pelvis. Breathing might get easier, but bathroom trips increase. Nesting instincts are in full swing."
+  },
+  {
+    "week": 36,
+    "sizeComparison": "romaine lettuce",
+    "weightGrams": "2700g",
+    "lengthCm": "47 cm",
+    "developmentBullets": [
+      "Most body systems are equipped for life on the outside",
+      "The digestive system is ready but hasn't had a real workout yet",
+      "As soon as baby feeds, digestion will kick into gear"
+    ],
+    "weeklySummary": "About 6 pounds and nearly ready. Most body systems — circulatory, musculoskeletal, respiratory — are just about equipped for life on the outside. The digestive system is standing by, ready to be activated the moment your baby takes their first suckle at the breast or bottle.",
+    "maternalChanges": "Pelvic pressure is common as baby settles deeper. Braxton Hicks may become more frequent. Your body is doing its final preparations — trust the process."
+  },
+  {
+    "week": 37,
+    "sizeComparison": "winter melon",
+    "weightGrams": "2900g",
+    "lengthCm": "48 cm",
+    "developmentBullets": [
+      "Baby is now considered full term",
+      "Fat is creating adorable dimples in elbows, knees, and shoulders",
+      "Baby is practicing breathing, sucking, blinking, and pivoting"
+    ],
+    "weeklySummary": "Exciting news — if your baby were born today, they'd be considered full term. At about 6.5 pounds, fat continues to form those kissable dimples in elbows, knees, and shoulders. Your baby is rehearsing everything: breathing amniotic fluid, sucking their thumb, blinking, and pivoting from side to side.",
+    "maternalChanges": "You might feel your baby's bottom shift from one side to the other. The waiting game intensifies. Rest, prepare, and savor these last moments of pregnancy."
+  },
+  {
+    "week": 38,
+    "sizeComparison": "pumpkin",
+    "weightGrams": "3100g",
+    "lengthCm": "49 cm",
+    "developmentBullets": [
+      "Vernix and lanugo are shedding in final preparation",
+      "More surfactant is being produced to prevent lung air sacs from sticking",
+      "Baby is close to 7 pounds and the 20-inch mark"
+    ],
+    "weeklySummary": "Close to 7 pounds and 20 inches — your baby is taking care of last-minute details. The protective vernix and lanugo are shedding, and the lungs are producing even more surfactant for that critical first breath. Your baby will be here before you know it.",
+    "maternalChanges": "Cervical changes may begin. You might notice the mucus plug loosening. Every twinge makes you wonder — is this it?"
+  },
+  {
+    "week": 39,
+    "sizeComparison": "small watermelon",
+    "weightGrams": "3300g",
+    "lengthCm": "50 cm",
+    "developmentBullets": [
+      "Growth has slowed but the brain is still developing rapidly",
+      "Skin has turned from pink to white (pigmentation comes after birth)",
+      "Baby's head may have dropped into the pelvis"
+    ],
+    "weeklySummary": "Around 7–8 pounds and 19–21 inches. Your baby's growth has slowed, but the brain is still developing at an extraordinary pace — and will continue for the first three years of life. If this is your first pregnancy, baby's head may have already dropped into your pelvis. You're so close.",
+    "maternalChanges": "Walking may feel more like waddling than ever. Easier breathing if baby has dropped, but more pelvic pressure. The anticipation is real."
+  },
+  {
+    "week": 40,
+    "sizeComparison": "watermelon",
+    "weightGrams": "3400g",
+    "lengthCm": "51 cm",
+    "developmentBullets": [
+      "Your baby is fully developed and ready to be born",
+      "Only about 5% of babies arrive on their exact due date",
+      "Baby will recognize your voice from the very first moment"
+    ],
+    "weeklySummary": "This is it — your due date week. Your baby is fully developed at about 6–9 pounds and 19–22 inches. When you meet your new arrival, say hello — your baby will recognize the sound of your voice. Only 5% of babies arrive on their exact due date, so patience is the final gift of pregnancy.",
+    "maternalChanges": "Watch for signs of labor: regular contractions, water breaking, or bloody show. Your body knows what to do — it's been practicing for nine months. You're about to meet your baby."
+  }
+]
